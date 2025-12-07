@@ -1,0 +1,149 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+html {
+    font-size: 62.5%;
+    color: #333;
+    font-family: "Open Sans", "Helvetica Neue",;
+}
+
+
+.nav{
+    display: flex;
+    justify-content: center;    
+    background-color: white;
+    min-height: 100vh;   
+}
+
+.menu{
+    background: url(./img/back.jfif) no-repeat center center;
+    background-size: cover; 
+    box-shadow: 0 2px 5px rgba(51, 62, 73, 0.1);
+    width: 50%;
+    height: 100%;
+    margin: auto;
+    position: relative;
+}
+
+.icon-user i {
+    color: #fff;
+    font-size: 50px;
+}
+
+.icon-user  {
+    position: absolute;
+    top: -12%;
+    left: 35%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: rgb(214, 48, 48);
+    border-radius: 100%;
+    width: 100px;
+    height: 100px;
+}
+
+.form {
+    position: relative;
+    background-color: rgb(21, 21, 21);
+    box-shadow: 0 2px 5px rgba(51, 62, 73, 0.1);
+    border-radius: 3px;
+    text-align: center;
+    padding: 32px 24px;
+    margin: 20% auto;
+    width: 360px;
+    align-self: center;
+}
+
+.form .heading {
+    margin-top: 24px;
+    font-size: 2rem;
+    color: #fff;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;  
+    /* để cho cái chữ user ằm trên 1 cột dọc */
+    margin-bottom: 20px;
+    position: relative;
+}
+
+.form-group .form-label {
+    font-size: 1.4rem;
+    font-weight: 600;
+    padding-bottom: 6px;
+    line-height: 1.8rem;
+    text-align: left;
+}
+
+.form-group .form-control {
+    color: white;
+    font-size: 1.4rem;
+    border-radius: 3px;
+    border: 1px solid #b3b3b3;
+    height: 40px;
+    outline: none;
+    padding: 8px 12px;
+    background: transparent;  
+    border: 0;
+    outline: 0;
+    border-bottom: 5px solid #c3c3c3;
+    padding-left: 0px;
+}
+
+.gen{
+    float: left;
+    margin-bottom: 20px;
+}
+  .gt{
+    color: white;
+    font-size: 22px;
+    margin-bottom: 5px;
+  }
+
+  .sex{
+    position: absolute;
+    width: 80px;
+    left: 2.2rem;
+    margin-bottom: 4rem;
+  }
+.form .form-submit {
+    background-color: red;
+    border-radius: 3px;
+    border: none;
+    border-radius: 20px;
+    outline: none;
+    width: 100%;
+    font-size: 1.4rem;
+    font-weight: 600;
+    padding: 12px 16px;
+    margin-top: 30px;
+    cursor: pointer;
+}
+
+.form .form-submit:hover {
+    background-color: #1ac7b6;
+}
+ .form-label, .heading, .desc, .form-submit  {
+    color: #fff;
+  }
+
+/* xử lí con mắt tuấn sang */
+.eyes{
+    position: absolute;
+    bottom: 1rem;
+    right: 0;
+    font-size: 22px;
+    color: #fff;
+}
+.eye:hover{
+    color:blue;
+} 
+/* css cho js mở con mắt  */
+ .eyes .hidden{
+    display: none;
+}
